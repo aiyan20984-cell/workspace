@@ -1,0 +1,48 @@
+body {
+  background-color: #131111;
+  color: #ffffff;
+  font-family: 'Segoe UI';
+}
+
+h1 {
+  color: #b31a0f;
+  font-size: 50px;
+  margin-bottom: 3px;
+  text-align: center;
+font-family: "Arial Black", Impact, sans-serif;  font-weight: bolder;
+}
+
+h2 {
+  color: #facc15;
+  text-align: center;
+  font-size: 38px;
+  margin-top: 0;
+  font-family:'sans-s"Segoe UI", sans-seriferif' ;
+  font-style: italic;
+  font-weight: bolder;
+}
+h3{
+    color: #0c16ad;
+    font-size: 28px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+img.right {
+  float: right;
+  margin-left: 20px;
+  width: 250px; 
+}
+.split-section {
+  display: flex;
+  flex-direction: row;    
+  align-items: center;     
+  justify-content: center; 
+  gap: 20px; 
+  padding: 0px 20px     ;         
+  margin-top: 0px;
+    }
+
+.info-side {
+  flex: 1;                    
+  text-align: left;
+  margin-top: 0;
+}
